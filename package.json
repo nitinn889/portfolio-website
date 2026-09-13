@@ -1,0 +1,21 @@
+{
+  "name": "robotics-portfolio",
+  "version": "1.0.0",
+  "description": "Scroll-driven WebGL robotics portfolio",
+  "main": "index.js",
+  "scripts": {
+    "check": "node --check dist/app.js && node --check dist/journey.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://git.chatgpt-team.site/b78ab348-2a3b-45bf-b2b9-cebf9e4e8b6f/appgprj_6aa6751ed9908191b24b48eaad2853b8.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "three": "^0.186.0"
+  },
+  "private": true
+}
